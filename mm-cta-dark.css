@@ -32,3 +32,11 @@
   color: #282828;
 }
 .mm-cta.mm-cta--dark a.mm-cta__btn:focus-visible { outline: 2px solid #F8F7F2; outline-offset: 2px; }
+
+/* 收合版深色（CTA-02）：外層 <details class="mm-cta-fold mm-cta-fold--dark">，裡面 section 照舊 mm-cta mm-cta--dark。 */
+.mm-cta-fold.mm-cta-fold--dark > summary {
+  color: #ECE1CE;
+  border-color: rgba(236, 225, 206, 0.35);
+  background: rgba(248, 247, 242, 0.04);
+}
+.mm-cta-fold.mm-cta-fold--dark > summary:focus-visible { outline-color: #F8F7F2; }
